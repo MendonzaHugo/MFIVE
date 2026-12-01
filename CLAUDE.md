@@ -4,12 +4,16 @@ Este repositório é o **condensador de todas as ideias e informações da MFive
 Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual e apontando para onde estão os detalhes.
 
 ## Sobre a empresa
-- **Nome:** M-Five Tecnologia (marca no logo: *M-Five Gestão e Finanças*; no repositório: MFive)
+- **Nome:** M-Five Tecnologia (razão social **MFIVE TECNOLOGIA LTDA**, CNPJ 24.491.689/0001-62). Marca no logo: *M-Five Gestão e Finanças*. Ver [`empresa/dados-cadastrais.md`](empresa/dados-cadastrais.md)
 - **Segmento:** BPO Financeiro — terceirização das rotinas financeiras **operacionais**
 - **Site:** https://mfivetecnologia.com.br — conteúdo extraído em [`empresa/site-institucional.md`](empresa/site-institucional.md)
 - **Sede/atuação:** Ribeirão Preto – SP e região · atendimento em todo o Brasil
 - **Público-alvo:** empresas (PMEs) que querem organizar o financeiro sem montar estrutura interna completa — faixas de faturamento usadas no pré-diagnóstico: até R$ 30 mil, R$ 30–100 mil, R$ 100–300 mil, acima de R$ 300 mil/mês
 - **Proposta de valor:** *"Seu financeiro mais organizado. Mais espaço para fazer sua empresa avançar."* — BPO Financeiro com proximidade: tecnologia organiza, a parceria entre pessoas faz a diferença
+- **Linhas de negócio:** (1) BPO Financeiro · (2) ERP **Omie**: licenças e implantação · (3) Desenvolvimento e integrações ("Portal Dev", BI) · (4) **White Label para contabilidades** ("Projeto Contador", 80% M-Five / 20% contabilidade). Ver [`servicos/portfolio.md`](servicos/portfolio.md)
+- **Clientes atuais:** More Cookies, Elerib, GCM Energia Solar, NO2/IC, Cadio, cliente de Franca. Ticket de R$ 800 a R$ 6.200/mês + implantação. Ver [`clientes/carteira.md`](clientes/carteira.md)
+- **Equipe:** Adriano (sócio e representante legal), Andréia (contratos), Jackeline (BI), Andressa, Thalles. Ver [`empresa/equipe.md`](empresa/equipe.md)
+- **Ferramentas:** Omie (ERP padrão), Clicksign, Adapta Cloud/BI. Ver [`empresa/ferramentas.md`](empresa/ferramentas.md)
 - **Pilares:** Proximidade · Clareza · Responsabilidade
 - **Limites do serviço:** a M-Five executa a rotina combinada; **decisões, aprovações e alçadas ficam com o cliente**; BPO **não substitui o contador**; **não prometemos percentual de economia**
 - Detalhes: [`empresa/`](empresa/)
@@ -20,9 +24,10 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 | `empresa/` | Visão, missão, valores, identidade visual, equipe e papéis |
 | `servicos/` | Portfólio de serviços, escopo de cada um, planos e precificação |
 | `processos/` | SOPs: onboarding de cliente, rotinas diária/semanal/mensal, fechamento |
-| `clientes/` | Modelos de contrato, checklists e templates (**nunca dados reais**) |
+| `clientes/` | Carteira (nome, escopo e valores), modelos de contrato e resumo contratual |
 | `comercial/` | Pitch, propostas, objeções e FAQ |
 | `ideias/` | Backlog de ideias e projetos futuros |
+| `atas/` | Atas das reuniões internas |
 | `decisoes/` | Registro de decisões (o que foi decidido, quando e por quê) |
 | `sistema/` | Especificações e, futuramente, código de sistemas da MFive |
 
@@ -33,7 +38,8 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 - Toda decisão relevante vira um arquivo em `decisoes/` (use o modelo em `decisoes/README.md`).
 - Ideias soltas vão para `ideias/backlog.md`.
 - **Tom de voz (site):** próximo, claro, cuidadoso, sem promessas exageradas — "a gente escuta", "combinados claros", "parceria".
-- **Segurança / LGPD:** nunca grave aqui CNPJs/CPFs reais, extratos, senhas, tokens ou dados de clientes. Apenas modelos e conhecimento.
+- **Segurança / LGPD:** de clientes, registre só **nome comercial, segmento, escopo e valores**. **Nunca** grave CNPJ/CPF de terceiros, endereços, nomes ou contatos de pessoas, listas de leads, salários individuais, extratos, senhas ou tokens. Os documentos originais ficam no drive da empresa. O CNPJ da própria M-Five pode ser registrado.
+- Contratos e propostas: partir dos modelos em `clientes/modelos/` e `comercial/propostas.md`, e rodar o checklist de consistência antes de enviar.
 - Ao terminar uma tarefa, faça commit com mensagem descritiva em português.
 
 ## Glossário
@@ -41,4 +47,8 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 - **CAP / CAR:** Contas a Pagar / Contas a Receber.
 - **Conciliação bancária:** conferência entre lançamentos do sistema e o extrato bancário.
 - **DRE:** Demonstração do Resultado do Exercício.
-- _adicione aqui os termos internos da MFive_
+- **White Label / Projeto Contador:** a contabilidade oferece o BPO com a marca dela, e a M-Five executa.
+- **Portal Dev:** painéis e integrações sob medida desenvolvidos pela M-Five sobre o Omie.
+- **Anexo I:** anexo do contrato que define atividades, alçadas, responsáveis e valores de cada cliente.
+- **Alçada:** limite de valor até o qual um pagamento pode ser aprovado por determinado responsável.
+- **Go-live:** fim da implantação, quando a operação está estabilizada (30–60 dias).

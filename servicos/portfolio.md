@@ -1,27 +1,44 @@
-# Portfólio de Serviços — BPO Financeiro
+# Portfólio de serviços
 
-> Fonte: site institucional (Soluções), em 2026-12-01.
+> Fontes: site institucional, propostas comerciais e contratos (2026-12-01).
 
-**Rotinas financeiras cuidadas para a empresa seguir em movimento.** A M-Five organiza e acompanha atividades operacionais do financeiro, com um escopo definido junto à empresa e ajustado ao volume e às prioridades do negócio. Atividades, frequência e entregáveis são confirmados no **diagnóstico** e no **onboarding**.
+A M-Five tem **quatro linhas de negócio**. O site institucional hoje comunica apenas a primeira.
 
-| # | Frente | O que inclui | O que é combinado com o cliente |
-|---|---|---|---|
-| 01 | **Contas a pagar e a receber** | Organização de compromissos, vencimentos, recebimentos e pendências para manter a rotina acompanhada | Calendário e alçadas de aprovação |
-| 02 | **Conciliação e fluxo de caixa** | Conferência dos registros disponíveis e organização das movimentações para facilitar o acompanhamento do caixa | Fontes de informação e frequência |
-| 03 | **Notas fiscais e cobranças** | Apoio operacional na emissão de notas, boletos e acompanhamento de cobranças, conforme o processo acordado | Responsáveis e autorizações, antes da execução |
-| 04 | **Relatórios gerenciais** | Organização de informações e relatórios, como fluxo de caixa e DRE, quando previstos no serviço | Formato e periodicidade |
-| 05 | **Tecnologia e automação** | Organização do fluxo de trabalho a partir das ferramentas que a empresa já usa e das possibilidades de integração | Ferramentas e integrações, avaliadas caso a caso |
+## 1. BPO Financeiro (rotina mensal)
+Execução das rotinas financeiras **operacionais** do cliente, com escopo definido no diagnóstico e no Anexo I do contrato.
 
-## Divisão de responsabilidades
-| A M-Five cuida da rotina combinada | A empresa mantém as decisões |
+| Frente | O que inclui (versão das propostas) |
 |---|---|
-| Acompanha e executa as atividades financeiras operacionais previstas no escopo, mantendo registros e processos organizados, dentro dos limites de acesso e aprovação definidos. | Define prioridades, aprova pagamentos conforme as alçadas acordadas e decide os caminhos do negócio. |
+| **Contas a pagar** | Lançamento e agendamento de fornecedores, impostos e folha. Conferência de NFs e boletos. Preparação dos pagamentos **para aprovação** do cliente. |
+| **Contas a receber** | Emissão de cobranças, boletos e links de pagamento. Acompanhamento de recebimentos e inadimplência. |
+| **Conciliação bancária** | Diária: pareamento das entradas e saídas do sistema com o extrato para zerar divergências. Inclui conciliação de caixa e de taxas de cartão em lojas. |
+| **Fluxo de caixa** | Realizado × projetado, com monitoramento de capital de giro. |
+| **Centros de custo** | Classificação de receitas e despesas por setor, projeto, filial ou CNPJ. |
+| **DRE gerencial** | Por competência, por CNPJ e **consolidada do grupo**. |
+| **Reuniões de resultado** | Mensais (ou quinzenais) com KPIs e planos de ação. Em alguns clientes há também um alinhamento diário de 15–30 min para aprovar pagamentos e recebimentos. |
+| **Interface contábil** | Envio organizado de extratos, comprovantes, notas e guias ao contador. A M-Five intermedeia dúvidas, mas **não faz contabilidade**. |
 
-## Fora do escopo
-- **Serviços contábeis.** O BPO não substitui o contador.
-- **Decisões financeiras.** Ficam com os responsáveis da empresa e seus profissionais.
+**Itens que aparecem como "não inclusos" nas propostas:** análise tributária, folha de pagamento, negociação de cobrança e, em alguns casos, emissão de NF e serviço de cobrança.
 
-## A detalhar internamente
-- [ ] Entregáveis padrão de cada frente
-- [ ] SLA e prazos por atividade
-- [ ] Ferramentas e ERPs com que trabalhamos
+## 2. ERP Omie: licenciamento e implantação
+- Licenças Omie por CNPJ, cobradas junto com a mensalidade ("BPO + Licenças").
+- Implantação: parametrização, plano de contas, regras de classificação e treinamento presencial.
+- Módulos usados: Financeiro, Faturamento (NF-e/NFS-e), Produção e Estoque, Compras, Fiscal e Relatórios.
+
+## 3. Desenvolvimento e integrações ("Portal Dev")
+- Painéis e integrações sob medida ligados ao Omie. Exemplo: painel de **faturamento e royalties** entre fábrica e franqueadora (More Cookies).
+- Integrações já feitas ou previstas: **PDV Fácil**, **OnDemander** (pedidos de franqueados), **Sicredi** (boletos e conciliação) e a ferramenta de cotação **Nexxus**.
+- BI para clientes (em estruturação, responsável: Jacke). Ver [`../empresa/ferramentas.md`](../empresa/ferramentas.md).
+
+## 4. Parceria com contabilidades: White Label / "Projeto Contador"
+A contabilidade oferece o BPO com **a marca dela**, e a M-Five executa. Detalhes em [`white-label-contabilidades.md`](white-label-contabilidades.md).
+
+## Projetos avulsos
+- **Reestruturação financeira** em 4 fases: diagnóstico, desenho, implantação e documentação. Ver [`reestruturacao-financeira.md`](reestruturacao-financeira.md).
+
+## Divisão de responsabilidades (vale para todas as linhas)
+| A M-Five executa | O cliente decide |
+|---|---|
+| Rotinas operacionais combinadas, dentro dos acessos e alçadas definidos | Prioridades, aprovação de pagamentos e caminhos do negócio |
+
+**Fora do escopo:** serviços contábeis (o BPO não substitui o contador), decisões financeiras, consultoria jurídica ou tributária e auditoria.
