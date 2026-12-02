@@ -13,7 +13,7 @@
 | 4 | Contrato → onboarding → operação (gates e prazos) | 20 min |
 | 5 | Caixa: orçamento, alçadas e despesas compartilhadas | 25 min |
 | 6 | Segurança da informação e equipamentos | 15 min |
-| 7 | Pontos adicionais (seção 11) e encaminhamentos | 15 min |
+| 7 | Pontos adicionais (seção 9) e encaminhamentos | 15 min |
 
 ---
 
@@ -202,7 +202,7 @@ Já está no orçamento do BP: R$ 40 por pessoa/mês (~R$ 3,4 mil em 2027).
 
 ---
 
-## 11. Pontos que ficaram de fora da lista *(sugestões do Claude)*
+## 9. Pontos que ficaram de fora da lista *(sugestões do Claude)*
 
 | # | Ponto | Por que importa |
 |---|---|---|
