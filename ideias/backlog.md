@@ -25,3 +25,4 @@
 - **Assinatura de e-mail:** o exemplo usa DDD (16), e o WhatsApp oficial é (35).
 - **Planilha financeira:** implantação da More Cookies registrada como R$ 2.000, enquanto o contrato prevê 3× R$ 4.500.
 - **Formas de pagamento:** os contratos ainda trazem "[BOLETO/TRANSFERÊNCIA/PIX]" sem definição.
+| 2026-12-02 | Padronizar os modelos de parceria (Indicação / Parceiro comercial / White Label) | 🗳️ Para decisão | Proposta em `gestao/reuniao-escopo-bp-orcamento-2027.md` (seção 9) |

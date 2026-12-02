@@ -1,6 +1,6 @@
 # Reunião: escopo, validação do BP 2027 e orçamento
 
-> Material de apoio preparado em 2026-12-02. Para cada problema: **diagnóstico → proposta → decisão a tomar → dono sugerido → prazo**.
+> Material de apoio preparado em 2026-12-02 (11 problemas levantados). Para cada problema: **diagnóstico → proposta → decisão a tomar → dono sugerido → prazo**.
 > Referências: [Business Plan 2027](../plano-2027/business-plan-2027.md) · [Modelo financeiro](../plano-2027/MFive_Projecao_2027.xlsx)
 
 ## Pauta sugerida (~2h30)
@@ -9,11 +9,11 @@
 |---|---|---|
 | 1 | Validação do BP 2027: premissas, cenário Base, aporte | 30 min |
 | 2 | **Organograma e papéis** (resolve a base dos itens 1, 5, 6 e 7) | 25 min |
-| 3 | Processo comercial único + fluxo da Andressa como padrão | 20 min |
+| 3 | Processo comercial único + fluxo da Andressa como padrão + **modelos de parceria** | 30 min |
 | 4 | Contrato → onboarding → operação (gates e prazos) | 20 min |
 | 5 | Caixa: orçamento, alçadas e despesas compartilhadas | 25 min |
 | 6 | Segurança da informação e equipamentos | 15 min |
-| 7 | Pontos adicionais (seção 9) e encaminhamentos | 15 min |
+| 7 | Pontos adicionais (seção 10) e encaminhamentos | 15 min |
 
 ---
 
@@ -202,7 +202,49 @@ Já está no orçamento do BP: R$ 40 por pessoa/mês (~R$ 3,4 mil em 2027).
 
 ---
 
-## 9. Pontos que ficaram de fora da lista *(sugestões do Claude)*
+## 9. Padronização dos modelos de parceria *(problema 11)*
+
+**Diagnóstico:** cada pessoa recebe uma proposta de parceria diferente. Os documentos atuais já mostram isso:
+- a apresentação para a Campez oferece **White Label 80/20**;
+- o contrato de parceria aceita **6 formas de remuneração** (comissão %, margem, fixo por cliente, faixa, pacote, híbrido);
+- o BP considera **contabilidades que entregam leads, com a M-Five vendendo e repassando 20%**;
+- as indicações que chegam pelo Thalles não têm regra nenhuma.
+
+**Riscos:** parceiros comparando condições entre si, compromissos que ninguém registrou, margem imprevisível e contratos que não batem com o que foi prometido.
+
+**Proposta: um catálogo com só 3 modelos, que ninguém oferece fora dele.**
+
+| | **A. Indicação** | **B. Parceiro comercial** | **C. White Label** |
+|---|---|---|---|
+| Para quem | Qualquer pessoa ou empresa que indique um cliente | Contabilidades e consultorias com carteira de clientes | Contabilidades que querem oferecer BPO com a **própria marca** |
+| O que o parceiro faz | Passa o contato e apresenta a M-Five | Entrega a base de leads e apresenta a M-Five aos clientes dele | Vende, fatura e é dono do relacionamento com o cliente |
+| O que a M-Five faz | Vende, contrata, fatura e opera | **Vende, contrata, fatura e opera** com a marca M-Five | **Opera** com a marca do parceiro, sob supervisão contábil |
+| Marca para o cliente | M-Five | M-Five | Parceiro |
+| Quem fatura o cliente | M-Five | M-Five | Parceiro (que paga a M-Five) |
+| Remuneração | **Comissão única**: _% de 1 mensalidade, a definir_ | **20% da mensalidade recebida**, enquanto o cliente estiver ativo | **80% M-Five / 20% parceiro** sobre o valor cobrado do cliente |
+| Contrato | Termo simples de indicação _(a criar)_ | `contrato-parceria-comercial-white-label.md`, opção "faturamento direto pela M-Five + comissão" | `contrato-bpo-white-label-apoio-contabil.md` |
+| No BP 2027 | ❌ não previsto | ✅ as 3 contabilidades atuais (11 clientes, repasse de R$ 33 mil) | ❌ não previsto |
+
+**Regras comuns a todos os modelos:**
+1. **A remuneração incide sobre o valor efetivamente recebido.** Cliente inadimplente não gera comissão.
+2. **Implantação não gera comissão** (ela é feita por outra empresa).
+3. **Preço caso a caso continua com a M-Five.** No White Label, o parceiro respeita o piso definido pela M-Five (cl. 6.3 do contrato de parceria).
+4. **Proteção de carteira de 12 meses** nos dois sentidos (já prevista nos contratos).
+5. **Sócios e colaboradores não recebem comissão de indicação.** As indicações do Thalles seguem para a Andressa (seção 2).
+6. **Quem oferece parceria:** só a Andressa e o Adriano. **Exceções ao catálogo:** aprovação dos 3 sócios.
+7. **Cadastro de parceiros:** uma lista única com parceiro, modelo, data, contrato assinado e clientes vinculados (Andréia).
+
+**Transição:** levantar **tudo o que já foi prometido a cada parceiro** (Campez e as 3 contabilidades) e enquadrar cada caso em A, B ou C. Os casos que não se encaixam vão para a decisão dos sócios.
+
+**Pontos de atenção:**
+- Na Campez foi oferecido o **modelo C (White Label)**, enquanto o BP considera o **modelo B** para as contabilidades. Confirmar qual vale em cada caso.
+- O texto do contrato de parceria permite várias formas de remuneração. Depois do catálogo aprovado, **ajustar o modelo para trazer só as opções dele**.
+
+**Decisões:** ☐ aprovar o catálogo A/B/C · ☐ valor da comissão do modelo A · ☐ confirmar 20% (B) e 80/20 (C) · ☐ quem pode oferecer · ☐ enquadrar os parceiros atuais
+
+---
+
+## 10. Pontos que ficaram de fora da lista *(sugestões do Claude)*
 
 | # | Ponto | Por que importa |
 |---|---|---|
@@ -224,6 +266,7 @@ Já está no orçamento do BP: R$ 40 por pessoa/mês (~R$ 3,4 mil em 2027).
 - [ ] Aporte: valor da reserva (sugestão de R$ 45 mil) e formato (acordo de sócios)
 - [ ] Organograma e matriz de responsabilidades
 - [ ] Processo comercial único (regra das indicações, CRM, aprovação de preço)
+- [ ] Catálogo de parcerias A/B/C e enquadramento dos parceiros atuais
 - [ ] Dona de contratos + gate "sem assinatura, sem operação"
 - [ ] Fluxo de onboarding com prazos
 - [ ] Alçadas de aprovação e dia de pagamento
