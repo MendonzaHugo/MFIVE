@@ -34,5 +34,5 @@ O cliente final assina com a contabilidade usando o [`contrato-servicos-contabei
 - Transparência LGPD: o cliente deve ser informado sobre a terceirização quando a lei exigir.
 
 ## A definir
-- [ ] Tabela comercial de referência com **preço mínimo** por faixa (exigida pela cl. 6.2 da parceria)
+- [ ] Como não há tabela de preços (decisão de 2026-12-02), ajustar a cl. 6.2 do contrato de parceria para "preço mínimo definido caso a caso pela M-Five"
 - [ ] Regras de comissão depois do encerramento da parceria

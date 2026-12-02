@@ -8,12 +8,12 @@
 | 2026-12-01 | Revisar a Política de Privacidade quando hospedagem e integrações forem definidas | ⚠️ Pendente | Exigência citada na própria política |
 | 2026-12-01 | Unificar a grafia da marca (M-Five × MFive × "M-Five Tecnologia" × "M-Five Gestão e Finanças") | 💡 Ideia | Definir o nome oficial e onde cada variação é usada |
 | 2026-12-01 | Página ou seção de cases e depoimentos de clientes | 💡 Ideia | O site ainda não tem prova social |
-| 2026-12-01 | Criar a tabela oficial de planos e o preço mínimo para White Label | ⚠️ Pendente | Rascunho em `servicos/precificacao.md`. O contrato de parceria exige tabela de referência |
-| 2026-12-01 | Plano de entrada para micro e pequenas empresas (~R$ 300/mês) | 💡 Ideia | A lista de indicações de Rio Preto sugere R$ 299 como valor mais comum |
-| 2026-12-01 | Incluir no site as linhas Omie, Integrações (Portal Dev) e White Label para contabilidades | 💡 Ideia | Hoje o site só fala do BPO |
+| 2026-12-01 | Criar a tabela oficial de planos e o preço mínimo para White Label | ❌ Descartado | Decisão de 2026-12-02: precificação caso a caso |
+| 2026-12-01 | Plano de entrada para micro e pequenas empresas (~R$ 300/mês) | ❌ Descartado | Precificação caso a caso. A lista de indicações de Rio Preto sugere R$ 299 como valor mais comum |
+| 2026-12-01 | Incluir no site as linhas Omie, Integrações (Portal Dev) e White Label para contabilidades | ⏸️ Adiado | Decisão de 2026-12-02: o site segue só com o BPO por enquanto |
 | 2026-12-01 | Usar o BI como produto e como isca comercial | 💡 Ideia | Ata 001 (responsável: Jacke) |
 | 2026-12-01 | Participar de eventos do setor | 💡 Ideia | Ata 001 |
-| 2026-12-01 | Corrigir inconsistências nas propostas e contratos | ⚠️ Pendente | Ver lista abaixo |
+| 2026-12-01 | Corrigir inconsistências nas propostas e contratos | 👤 Com a equipe | A equipe corrige direto nos originais (lista abaixo como referência) |
 
 ## Inconsistências encontradas nos documentos (2026-12-01)
 - **Proposta Elerib:** a capa diz "2 CNPJs", mas o investimento fala em "Gestão completa dos **5 CNPJs**" e cita "5 licenças Omie" (texto herdado da proposta More Cookies). A proposta também lista emissão de boletos e NF em "Contas a Receber" e, ao mesmo tempo, "Emissão de Nota Fiscal" e "Serviço de cobrança" como **não inclusos**.

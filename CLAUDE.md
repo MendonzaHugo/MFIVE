@@ -39,6 +39,8 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 - Ideias soltas vão para `ideias/backlog.md`.
 - **Tom de voz (site):** próximo, claro, cuidadoso, sem promessas exageradas — "a gente escuta", "combinados claros", "parceria".
 - **Segurança / LGPD:** de clientes, registre só **nome comercial, segmento, escopo e valores**. **Nunca** grave CNPJ/CPF de terceiros, endereços, nomes ou contatos de pessoas, listas de leads, salários individuais, extratos, senhas ou tokens. Os documentos originais ficam no drive da empresa. O CNPJ da própria M-Five pode ser registrado.
+- **Preço:** não há tabela de preços. Tudo é precificado **caso a caso**, então nunca sugira planos ou tabela.
+- **Site:** comunica só o BPO Financeiro. Não sugerir incluir Omie, Dev ou White Label (decisão de 2026-12-02).
 - Contratos e propostas: partir dos modelos em `clientes/modelos/` e `comercial/propostas.md`, e rodar o checklist de consistência antes de enviar.
 - Ao terminar uma tarefa, faça commit com mensagem descritiva em português.
 

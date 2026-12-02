@@ -1,6 +1,6 @@
 # Precificação
 
-> Referências reais extraídas de propostas e contratos (2026-12-01). A tabela oficial de planos **ainda não existe**, e montá-la é uma pendência (ata 001: "estruturar três modelos de proposta").
+> **Política (decisão de 2026-12-02): não há tabela de preços. Cada proposta é precificada caso a caso**, a partir do escopo e dos fatores abaixo. As faixas servem apenas como referência histórica.
 
 ## Faixas praticadas
 | Componente | Faixa observada | Exemplos |
@@ -22,12 +22,4 @@
 Nº de CNPJs ou unidades · contas bancárias · volume de lançamentos · sistemas integrados · frentes contratadas · reuniões (diárias × mensais) · presencial × remoto.
 
 ## Referência externa: leads com "valor sugerido"
-A planilha *Indicação Rio Preto* traz valores sugeridos de R$ 299 a R$ 4.834,80/mês. A faixa mais comum é **R$ 299**, muito abaixo do ticket atual. Vale avaliar um **plano de entrada** para micro e pequenas empresas.
-
-## Proposta de estrutura de planos *(rascunho para discussão)*
-| Plano | Para quem | Inclui | Mensalidade |
-|---|---|---|---|
-| Essencial | 1 CNPJ, baixo volume | Contas a pagar e a receber + conciliação + relatório mensal | _a definir_ |
-| Gestão | 1–2 CNPJs | Essencial + fluxo projetado + DRE + reunião mensal | _a definir_ |
-| Grupo | 3+ CNPJs | Gestão + DRE consolidada + centros de custo + Omie | _a definir_ |
-| Projetos | qualquer | Reestruturação, integrações, BI | sob orçamento |
+A planilha *Indicação Rio Preto* traz valores sugeridos de R$ 299 a R$ 4.834,80/mês. A faixa mais comum é **R$ 299**, muito abaixo do ticket atual. Isso fica só como dado de mercado, porque não há plano de entrada (preço caso a caso).
