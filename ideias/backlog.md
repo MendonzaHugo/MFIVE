@@ -14,6 +14,7 @@
 | 2026-12-01 | Usar o BI como produto e como isca comercial | 💡 Ideia | Ata 001 (responsável: Jacke) |
 | 2026-12-01 | Participar de eventos do setor | 💡 Ideia | Ata 001 |
 | 2026-12-01 | Corrigir inconsistências nas propostas e contratos | 👤 Com a equipe | A equipe corrige direto nos originais (lista abaixo como referência) |
+| 2026-12-02 | Padronizar os modelos de parceria (Indicação / Parceiro comercial / White Label) | 🗳️ Para decisão | Proposta em `gestao/reuniao-escopo-bp-orcamento-2027.md` (seção 9) |
 
 ## Inconsistências encontradas nos documentos (2026-12-01)
 - **Proposta Elerib:** a capa diz "2 CNPJs", mas o investimento fala em "Gestão completa dos **5 CNPJs**" e cita "5 licenças Omie" (texto herdado da proposta More Cookies). A proposta também lista emissão de boletos e NF em "Contas a Receber" e, ao mesmo tempo, "Emissão de Nota Fiscal" e "Serviço de cobrança" como **não inclusos**.
@@ -25,4 +26,3 @@
 - **Assinatura de e-mail:** o exemplo usa DDD (16), e o WhatsApp oficial é (35).
 - **Planilha financeira:** implantação da More Cookies registrada como R$ 2.000, enquanto o contrato prevê 3× R$ 4.500.
 - **Formas de pagamento:** os contratos ainda trazem "[BOLETO/TRANSFERÊNCIA/PIX]" sem definição.
-| 2026-12-02 | Padronizar os modelos de parceria (Indicação / Parceiro comercial / White Label) | 🗳️ Para decisão | Proposta em `gestao/reuniao-escopo-bp-orcamento-2027.md` (seção 9) |
