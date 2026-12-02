@@ -16,7 +16,7 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 - **Ferramentas:** Omie (ERP padrão), Clicksign, Adapta Cloud/BI. Ver [`empresa/ferramentas.md`](empresa/ferramentas.md)
 - **Pilares:** Proximidade · Clareza · Responsabilidade
 - **Limites do serviço:** a M-Five executa a rotina combinada; **decisões, aprovações e alçadas ficam com o cliente**; BPO **não substitui o contador**; **não prometemos percentual de economia**
-- **Plano 2027 (Base):** de 4 para 54 clientes, receita de R$ 906 mil, ponto de equilíbrio em abr/27, aporte de ~R$ 23 mil, lucro de R$ 48,9 mil/mês em dez/27. Meta dos sócios: R$ 50 mil/mês de distribuição, o que equivale a ~R$ 200 mil/mês de faturamento. Ver [`plano-2027/`](plano-2027/)
+- **Plano 2027 (Base):** de 4 para 54 clientes, receita de R$ 906 mil, ponto de equilíbrio em abr/27, aporte de ~R$ 25 mil, lucro de R$ 48,5 mil/mês em dez/27. Meta dos sócios: R$ 50 mil/mês de distribuição, o que equivale a ~R$ 200 mil/mês de faturamento. Ver [`plano-2027/`](plano-2027/)
 - Detalhes: [`empresa/`](empresa/)
 
 ## Mapa do repositório
@@ -29,6 +29,7 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 | `comercial/` | Pitch, propostas, objeções e FAQ |
 | `ideias/` | Backlog de ideias e projetos futuros |
 | `atas/` | Atas das reuniões internas |
+| `gestao/` | Materiais de gestão: pautas, propostas de organograma, processos internos e alçadas |
 | `decisoes/` | Registro de decisões (o que foi decidido, quando e por quê) |
 | `plano-2027/` | Business Plan 2027 (linha BPO) e modelo financeiro `.xlsx` |
 | `sistema/` | Especificações e, futuramente, código de sistemas da MFive |
