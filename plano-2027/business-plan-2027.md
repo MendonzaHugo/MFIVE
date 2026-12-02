@@ -151,7 +151,7 @@ Concentrar o 1º semestre em **Ribeirão Preto**, onde estão a base de clientes
 - **Aporte necessário: ~R$ 26 mil** (cenário Base), concentrado em **jan–fev/27**. A mesma premissa dá ~R$ 35 mil no Conservador.
 - **Recomendação:** que o Adriano disponibilize **R$ 40 mil** de reserva. Isso cobre o cenário Conservador com folga, já que o recebimento dos clientes pode atrasar alguns dias.
 - O caixa fica positivo a partir de **jul/27** e fecha o ano com ~R$ 198 mil, antes de distribuições.
-- **Política de distribuição sugerida:** só distribuir lucro depois de devolver o aporte e de formar uma reserva de **2 meses de custo fixo**, cerca de R$ 120 mil em dez/27.
+- **Política de distribuição sugerida:** só distribuir lucro depois de devolver o aporte e de formar uma reserva de **2 meses de custo fixo**, cerca de R$ 125 mil em dez/27.
 
 ## 9. Metas trimestrais e indicadores
 
