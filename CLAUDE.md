@@ -12,11 +12,11 @@ Toda sessão do Claude Code começa lendo este arquivo. Mantenha-o curto, atual 
 - **Proposta de valor:** *"Seu financeiro mais organizado. Mais espaço para fazer sua empresa avançar."* — BPO Financeiro com proximidade: tecnologia organiza, a parceria entre pessoas faz a diferença
 - **Linhas de negócio:** (1) BPO Financeiro · (2) ERP **Omie**: licenças e implantação · (3) Desenvolvimento e integrações ("Portal Dev", BI) · (4) **White Label para contabilidades** ("Projeto Contador", 80% M-Five / 20% contabilidade). Ver [`servicos/portfolio.md`](servicos/portfolio.md)
 - **Clientes atuais:** More Cookies, Elerib, GCM Energia Solar, NO2/IC, Cadio, cliente de Franca. Ticket de R$ 800 a R$ 6.200/mês + implantação. Ver [`clientes/carteira.md`](clientes/carteira.md)
-- **Equipe:** Adriano (sócio e representante legal), Andréia (contratos), Jackeline (BI), Andressa, Thalles. Ver [`empresa/equipe.md`](empresa/equipe.md)
+- **Sócios (1/3 cada):** Jackeline Freitas (atendimento a clientes, pró-labore R$ 4,5 mil), Thalles Mendonça (implantação, pró-labore R$ 4,5 mil), Adriano Mendonça (gestão, sem pró-labore, investidor). **Equipe:** Andressa (comercial), Andréia (contratos). Ver [`empresa/equipe.md`](empresa/equipe.md)
 - **Ferramentas:** Omie (ERP padrão), Clicksign, Adapta Cloud/BI. Ver [`empresa/ferramentas.md`](empresa/ferramentas.md)
 - **Pilares:** Proximidade · Clareza · Responsabilidade
 - **Limites do serviço:** a M-Five executa a rotina combinada; **decisões, aprovações e alçadas ficam com o cliente**; BPO **não substitui o contador**; **não prometemos percentual de economia**
-- **Plano 2027 (Base):** de 4 para 54 clientes, receita de R$ 906 mil, ponto de equilíbrio em mar/27, aporte de ~R$ 26 mil. Meta dos sócios: R$ 50 mil/mês de distribuição, o que equivale a ~R$ 200 mil/mês de faturamento. Ver [`plano-2027/`](plano-2027/)
+- **Plano 2027 (Base):** de 4 para 54 clientes, receita de R$ 906 mil, ponto de equilíbrio em abr/27, aporte de ~R$ 23 mil, lucro de R$ 48,9 mil/mês em dez/27. Meta dos sócios: R$ 50 mil/mês de distribuição, o que equivale a ~R$ 200 mil/mês de faturamento. Ver [`plano-2027/`](plano-2027/)
 - Detalhes: [`empresa/`](empresa/)
 
 ## Mapa do repositório
